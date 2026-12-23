@@ -1,90 +1,94 @@
-# 🎀 Zayra Quynaat 
+<!-- HEADER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:312e81&height=200&section=header&text=Zayra%20Quynaat&fontSize=46&fontColor=f8fafc&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20BCA%20%2727%20%7C%20Java%20%26%20MERN&descSize=17&descAlignY=66&animation=fadeIn" alt="Zayra Quynaat Header" />
+</p>
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=F4B6D2&height=180&section=header&text=Welcome%20to%20my%20Profile&fontSize=35&fontColor=ffffff&animation=fadeIn)
+<!-- TYPING TAGLINE -->
+<p align="center">
+  <a href="https://github.com/zqzayra-cloud">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+full-stack+apps+with+Node.js%2C+Express+%26+MongoDB;Sharpening+DSA+%26+OOP+fundamentals+in+Java;Open+to+Software+Engineering+%26+Full-Stack+Internships" alt="Typing animation" />
+  </a>
+</p>
 
-### 🌷 BCA Student | Aspiring Developer | Lifelong Learner
+<!-- QUICK ACTION BADGES -->
+<p align="center">
+  <a href="mailto:zayra8608@gmail.com"><img src="https://img.shields.io/badge/Status-Open_to_Internships-0EA5E9?style=for-the-badge&labelColor=0D1117" alt="Open to Internships" /></a>
+  <a href="https://www.linkedin.com/in/zayra-quynaat-6835352b6/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://x.com/zaiiiraaaq"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="X" /></a>
+  <a href="mailto:zayra8608@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>
 
-Welcome to my little corner of GitHub! ♡
+<br/>
 
-I'm a BCA student passionate about technology, creativity, and problem-solving. I love exploring new technologies and building meaningful projects.
+## About
 
-- 🎓 Pursuing Bachelor of Computer Applications.
-- 💻 Learning Java and Data Structures & Algorithms.
-- 🌐 Exploring Full-Stack Web Development.
-- 🌱 Currently learning MongoDB, Express.js and Node.js.
-- 🚀 Working towards exciting internship opportunities.
+I'm a **Bachelor of Computer Applications (BCA)** student at **Ranchi University** (expected 2027), focused on backend engineering, full-stack web development, and core computer science fundamentals. I like turning ideas into clean, working software—and understanding how things work under the hood rather than stopping at the surface.
 
-**Dream big. Learn constantly. Build fearlessly.** 💗
-
----
-
-## 💗 My Tech Stack
-
-![Java](https://img.shields.io/badge/Java-E6A4B4?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF9E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-B9C9E8?style=for-the-badge&logo=c&logoColor=black)
-
-![HTML5](https://img.shields.io/badge/HTML5-E8A18D?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-B9C9E8?style=for-the-badge&logo=css3&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-B7D7B0?style=for-the-badge&logo=nodedotjs&logoColor=black)
-![Express](https://img.shields.io/badge/Express-D8C5E8?style=for-the-badge&logo=express&logoColor=black)
-![EJS](https://img.shields.io/badge/EJS-D8E6B0?style=for-the-badge&logo=ejs&logoColor=black)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-B7D7B0?style=for-the-badge&logo=mongodb&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-B9C9E8?style=for-the-badge&logo=mysql&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F4B6A6?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-E5C9E8?style=for-the-badge&logo=github&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-B9D9E8?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+- **Building:** Full-stack web applications with Node.js, Express.js, MongoDB/Mongoose, and MySQL.
+- **Practicing:** Data Structures, Algorithms, and Object-Oriented Programming in Java.
+- **Seeking:** Software Engineering or Full-Stack Developer internships where I can ship real features and learn from strong engineering teams.
 
 ---
 
-## 🌱 Currently Learning
+## Tech Stack
 
-- Java & DSA
-- Backend Development
-- MongoDB & Mongoose
-- Full-Stack Web Development
-- Problem Solving
-
----
-
-## 🎯 My 2027 Goals
-
-- [ ] Build meaningful real-world projects.
-- [ ] Improve my DSA skills.
-- [ ] Contribute to open source.
-- [ ] Secure a good internship.
-- [ ] Build a strong developer portfolio.
-- [ ] Keep learning and growing.
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![C](https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=A8B9CC) ![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6) ![EJS](https://img.shields.io/badge/EJS-161B22?style=for-the-badge&logo=ejs&logoColor=B4CA65) |
+| **Backend & DB** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248) ![Mongoose](https://img.shields.io/badge/Mongoose-161B22?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF) ![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge) |
 
 ---
 
-## 🌐 Let's Connect
+## Featured Work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-D8B4E2?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/zayra-quynaat-6835352b6/)
-
-[![Pinterest](https://img.shields.io/badge/Pinterest-F4A6B8?style=for-the-badge&logo=pinterest&logoColor=black)](https://pin.it/3tczs2vwB)
-
-[![X](https://img.shields.io/badge/X-E6D5F7?style=for-the-badge&logo=x&logoColor=black)](https://x.com/zaiiiraaaq)
-
-[![Email](https://img.shields.io/badge/Email-F4B6C2?style=for-the-badge&logo=gmail&logoColor=black)](mailto:zayra8608@gmail.com)
+| Project | Overview | Status |
+| :--- | :--- | :--- |
+| **[Wonder List](https://github.com/zqzayra-cloud?tab=repositories)** | Full-stack web application built from the ground up, focusing on clean project architecture, backend routing, and database workflows. | `In Development` |
+| **[All Repositories](https://github.com/zqzayra-cloud?tab=repositories)** | Coursework, backend practice apps, database experiments, and Java DSA solutions. | `Active` |
 
 ---
 
-## 📊 GitHub Statistics
+## Current Focus
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zqzayra-cloud&show_icons=true&theme=omni&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zqzayra-cloud&layout=compact&theme=omni&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=zqzayra-cloud&theme=omni&hide_border=true)
+- **Backend Engineering:** Designing RESTful APIs, relational/NoSQL schemas, and clean Express middleware.
+- **Problem Solving:** Daily Java DSA practice targeting arrays, strings, recursion, linked lists, trees, and core OOP patterns.
+- **Shipping End-to-End:** Moving from tutorial exercises to deployed, recruiter-ready full-stack projects.
+- **Open Source & Internships:** Reading real-world codebases, making meaningful contributions, and preparing for technical interviews.
 
 ---
 
+## GitHub Activity
 
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=zqzayra-cloud&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&border_color=1E293B&border_radius=8" alt="Zayra's GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zqzayra-cloud&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&border_color=1E293B&border_radius=8" alt="Zayra's Top Languages" />
+</p>
 
-## ✨ A Little Reminder
+<p align="center">
+  <img width="68%" src="https://streak-stats.demolab.com?user=zqzayra-cloud&background=0D1117&border=1E293B&stroke=1E293B&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&currStreakNum=F8FAFC&sideLabels=C9D1D9&sideNums=F8FAFC&dates=94A3B8&border_radius=8" alt="Zayra's GitHub Streak" />
+</p>
 
-*She believed in her dreams, so she kept learning, building and growing.* 🎀
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=zqzayra-cloud&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=8" alt="Zayra's GitHub Trophies" />
+</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=F4B6D2&height=100&section=footer)
+---
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/zayra-quynaat-6835352b6/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="Connect on LinkedIn" /></a>
+  <a href="https://x.com/zaiiiraaaq"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="Follow on X" /></a>
+  <a href="mailto:zayra8608@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Send an Email" /></a>
+</p>
+
+<p align="center">
+  <sub><i>Always shipping, always sharpening the fundamentals.</i></sub>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:1e293b,100:0d1117&height=100&section=footer" alt="Footer" />
+</p>
