@@ -81,11 +81,7 @@ I'm a BCA student passionate about technology, creativity, and problem-solving. 
 
 ---
 
-## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=zqzayra-cloud&theme=dracula&no-frame=true&no-bg=true)
-
----
 
 ## ✨ A Little Reminder
 
