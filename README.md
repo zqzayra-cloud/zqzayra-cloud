@@ -6,7 +6,7 @@
 <!-- TYPING TAGLINE -->
 <p align="center">
   <a href="https://github.com/zqzayra-cloud">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+full-stack+apps+with+Node.js%2C+Express+and+MongoDB;Practicing+DSA+and+OOP+fundamentals+in+Java;Open+to+Software+Engineering+and+Full-Stack+Internships" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+full-stack+apps+with+MongoDB%2C+Express%2C+React+and+Node.js;Practicing+DSA+and+OOP+fundamentals+in+Java;Open+to+Software+Engineering+and+Full-Stack+Internships" alt="Typing animation" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 I'm a **Bachelor of Computer Applications (BCA)** student at **Ranchi University** (expected 2027), focused on backend engineering, full-stack web development, and core computer science fundamentals. I like turning ideas into clean, working software—and understanding how things work under the hood rather than stopping at the surface.
 
-- **Building:** Full-stack web applications with Node.js, Express.js, MongoDB/Mongoose, and MySQL.
+- **Building:** Full-stack web applications with MongoDB, Express.js, React, Node.js, and MySQL.
 - **Practicing:** Data Structures, Algorithms, and Object-Oriented Programming in Java.
 - **Seeking:** Software Engineering or Full-Stack Developer internships where I can ship real features and learn from strong engineering teams.
 
@@ -35,7 +35,7 @@ I'm a **Bachelor of Computer Applications (BCA)** student at **Ranchi University
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | ![Java](https://img.shields.io/badge/Java-161B22?style=for-the-badge&logo=openjdk&logoColor=ED8B00) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![C](https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=A8B9CC) ![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6) ![EJS](https://img.shields.io/badge/EJS-161B22?style=for-the-badge&logo=ejs&logoColor=B4CA65) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=1572B6) ![EJS](https://img.shields.io/badge/EJS-161B22?style=for-the-badge&logo=ejs&logoColor=B4CA65) |
 | **Backend & DB** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=FFFFFF) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=47A248) ![Mongoose](https://img.shields.io/badge/Mongoose-161B22?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF) ![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge) |
 
@@ -45,7 +45,7 @@ I'm a **Bachelor of Computer Applications (BCA)** student at **Ranchi University
 
 | Project | Overview | Status |
 | :--- | :--- | :--- |
-| **[Wonder List](https://github.com/zqzayra-cloud?tab=repositories)** | Full-stack web application built from the ground up, focusing on clean project architecture, backend routing, and database workflows. | `In Development` |
+| **[RoamNest](https://github.com/zqzayra-cloud?tab=repositories)** | Full-stack stays & local experiences booking platform built with the **MERN** stack. Supports property/experience hosting, reservation management, **JWT** authentication, **Cloudinary** image uploads, and **Razorpay** payments. | `In Development` |
 | **[All Repositories](https://github.com/zqzayra-cloud?tab=repositories)** | Coursework, backend practice apps, database experiments, and Java DSA solutions. | `Active` |
 
 ---
