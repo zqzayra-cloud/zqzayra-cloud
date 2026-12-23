@@ -1,12 +1,12 @@
 <!-- HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:312e81&height=200&section=header&text=Zayra%20Quynaat&fontSize=46&fontColor=f8fafc&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20BCA%20%2727%20%7C%20Java%20%26%20MERN&descSize=17&descAlignY=66&animation=fadeIn" alt="Zayra Quynaat Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e293b,100:312e81&height=200&section=header&text=Zayra%20Quynaat&fontSize=46&fontColor=f8fafc&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20BCA%202027%20%7C%20Java%20%2B%20MERN&descSize=17&descAlignY=66&animation=fadeIn" alt="Zayra Quynaat Header" />
 </p>
 
 <!-- TYPING TAGLINE -->
 <p align="center">
   <a href="https://github.com/zqzayra-cloud">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+full-stack+apps+with+Node.js%2C+Express+%26+MongoDB;Sharpening+DSA+%26+OOP+fundamentals+in+Java;Open+to+Software+Engineering+%26+Full-Stack+Internships" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+full-stack+apps+with+Node.js%2C+Express+and+MongoDB;Practicing+DSA+and+OOP+fundamentals+in+Java;Open+to+Software+Engineering+and+Full-Stack+Internships" alt="Typing animation" />
   </a>
 </p>
 
